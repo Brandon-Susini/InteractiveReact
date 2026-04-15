@@ -1,3 +1,29 @@
+/*
+Pink and pastel
+CSS HEX
+--rosewood: #c33c54ff;
+--muted-teal: #9ebc9eff;
+--cotton-rose: #ffcfd2ff;
+--cherry-blossom: #ffafc5ff;
+--ebony: #575a4bff;
+
+CSS HSL 
+--rosewood: hsla(349, 53%, 50%, 1);
+--muted-teal: hsla(120, 18%, 68%, 1);
+--cotton-rose: hsla(356, 100%, 91%, 1);
+--cherry-blossom: hsla(344, 100%, 84%, 1);
+--ebony: hsla(72, 9%, 32%, 1);
+*/
+
+
+/* 
+Poliwhirl
+primary: hsl(214, 50%, 55%)
+secondary: hsl(0, 0%, 100%)
+accent: hsl(0, 0%, 32%)
+*/
+
+
 :root {
   --text: #6b6375;
   --text-h: #08060d;

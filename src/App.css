@@ -1,5 +1,5 @@
 header {
-  height:10vh;
+  height:8vh;
   padding:20px;
   text-align:center;
   align-content:center;
@@ -14,13 +14,18 @@ header {
   }
 }
 
+.main-content{
+  width:80%;
+  margin: 0 auto;
+}
+
 
 .add-ingredient-form{
   display:flex;
   height:10vh;
   margin: 30px auto;
   align-items:center;
-  justify-content: center;
+  justify-content: space-between;
   gap:10px;
 }
 
@@ -38,4 +43,41 @@ header {
   border-radius:5px;
 
   font-size:0.875rem;
+  &:hover{
+    background-color:hsl(from black h s 10%);
+  }
 }
+
+.ing-list{
+  text-align:left;
+}
+
+
+/* Form Component Styling */
+
+.signup-main{
+  display:flex;
+  flex-direction:column;
+  max-width:35vw;
+  margin: 0 auto 10vh auto;
+  @media(min-width:420px){
+    width:80vw;
+  }
+  @media(max-width:420px){
+    max-width:100vw;
+  }
+  
+}
+.signup-main form{
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  text-align:left;
+}
+
+.signup-main fieldset{
+  display:flex;
+  flex-direction:column;
+  text-align:left;
+}
+
